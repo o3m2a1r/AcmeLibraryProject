@@ -1,0 +1,4 @@
+C:\Users\hic\Documents\GitHub\AcmeLibraryProject\AcmeLibraryProject\AcmeLibraryProject\bin\AcmeLibraryProject.dll
+C:\Users\hic\Documents\GitHub\AcmeLibraryProject\AcmeLibraryProject\AcmeLibraryProject\bin\AcmeLibraryProject.pdb
+C:\Users\hic\Documents\GitHub\AcmeLibraryProject\AcmeLibraryProject\AcmeLibraryProject\obj\Debug\AcmeLibraryProject.dll
+C:\Users\hic\Documents\GitHub\AcmeLibraryProject\AcmeLibraryProject\AcmeLibraryProject\obj\Debug\AcmeLibraryProject.pdb
